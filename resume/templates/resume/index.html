@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ resume.name }} - Resume</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/resume.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="resume-container">
+        <header class="resume-header">
+            <h1 class="name">{{ resume.name }}</h1>
+            <div class="contact-info">
+                {% for contact_item in resume.contact %}
+                    <span class="contact-item">{{ contact_item }}</span>
+                    {% if not forloop.last %}<span class="separator">|</span>{% endif %}
+                {% endfor %}
+            </div>
+        </header>
+
+        <main class="resume-content">
+            {% for section in resume.sections %}
+            <section class="resume-section">
+                <h2 class="section-title">{{ section.title }}</h2>
+                <div class="section-content">
+                    {% for item in section.items %}
+                        {% if item.type == 'header' %}
+                        <div class="item-header">
+                            {% for run in item.content %}
+                                <span class="{% if run.bold %}bold{% endif %} {% if run.italic %}italic{% endif %}">{{ run.text }}</span>
+                            {% endfor %}
+                        </div>
+                        {% elif item.type == 'bullet' %}
+                        <div class="bullet-item">
+                            {% for run in item.content %}
+                                <span class="{% if run.bold %}bold{% endif %} {% if run.italic %}italic{% endif %}">{{ run.text }}</span>
+                            {% endfor %}
+                        </div>
+                        {% else %}
+                        <div class="text-item">
+                            {% for run in item.content %}
+                                <span class="{% if run.bold %}bold{% endif %} {% if run.italic %}italic{% endif %}">{{ run.text }}</span>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                    {% endfor %}
+                </div>
+            </section>
+            {% endfor %}
+        </main>
+    </div>
+</body>
+</html>

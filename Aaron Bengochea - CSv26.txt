@@ -1,0 +1,64 @@
+Aaron Bengochea
+(305) 898–7272 | aaronbengochea1@gmail.com | github.com/aaronbengochea | linkedin.com/in/abengochea 
+
+EDUCATION
+NYU Tandon School of Engineering		                		                                             		   	         New York, NY 
+Master of Science in Computer Science | GPA: 3.78 | Expected Graduation: December 2025
+Florida International University		                                                                                                                                       Miami, FL
+Bachelor of Science in Finance | GPA: 3.88
+Relevant Coursework: Algorithms, Machine Learning, Advanced Algorithmic Machine Learning, Deep Learning, Distributed Systems, Data Engineering, Database Systems, Web Search Engines, Operating Systems, Advancements in AI and Deep Learning Architecture
+PROJECT PORTFOLIO
+Pulse - Real-Time Text Similarity Article Recommendation System:
+Developed a text similarity recommendation system which performs efficient minhash locality sensitive hashing on large scale text datasets
+Designed a robust streaming news article metadata pipeline which ingests, transforms, and stores large-scale article metadata from multiple producers
+Created a containerized group of microservices allowing for scalability using Docker, AWS EKS, Kafka, Apache Spark, MongoDB, and FastAPI
+Implemented Spark ML’s distributed MinHashLSH for approximate Jaccardian similarity, using CountVectorizer to generate binary feature vectors 
+Performed efficient searching on a 20M+ article corpus, returning the top K articles with highest similarity to the target article and their sentiment scores
+WonderScan - Breast Cancer Classifier Model:
+Trained a regularized logistic regression model using stochastic gradient descent (SGD) on a breast cancer dataset to classify malignant and benign cases
+Evaluated model performance across various learning rates, comparing adaptive gradient with SGD to optimize training efficiency and accuracy
+Performed cross-validation and hyper-parameter tuning to enhance model generalizability and ensure robust classification performance 
+Tuned the regularization parameter to achieve optimal recall, aiming to minimize false negatives and ensure sensitive detection of malignant cases
+GoldenEye - Efficient Frontier Portfolio Simulation Model:
+Developed a model that simulates all possible diversifications of a portfolio, classifying optimal portfolios as a function of Sharpe and Santino ratios
+Integrated Carhart 4-factor expected returns model into the parameters of the model, ensuring seamless integration and efficiency metric granularity
+Implemented a robust data pipeline which ingests, stores, cleans, aligns, and merges all relevant data, efficiently transforming the data 
+Performed thorough research on multiple aspects of diversification on portfolio management which involved testing, recording, and visualizing results
+TaskPad - Kubernetes Powered To-Do List: 
+Developed a containerized backend API using Flask and MongoDB, deployed on AWS EKS with Docker and Kubernetes for robust cloud orchestration
+Configured AWS Load Balancer Controller with properly tagged VPC subnets to provision public load balancers, ensuring reliable traffic distribution
+Integrated Prometheus and Alertmanager with custom PrometheusRule resources to monitor cluster health and trigger real-time Slack notifications
+Automated rolling updates and scaling using Kubernetes Deployments via Helm, ensuring high availability in a dynamic cloud environment
+PROFESSIONAL EXPERIENCE
+Amazon	    						                     				     May 2025 – August 2025
+Supply Chain Optimization Technologies: Fulfillment Optimization - Internship (Transfer Capacity Planning - TCP) | Austin, TX
+Developed distributed pipeline powering reactive transfer planning across 200+ FCs using StepFunctions, Lambda, ECS, ElastiCache, DDB, S3, Sagemaker, Spark, Andes Data Lake, and Cradle
+Decoupled ingestion dependencies to enable hourly intraday execution while preserving allocation correctness and transfer feasibility
+Designed scalable batch ETL via Andes + Cradle; outputs powered TCP & SageMaker for continuous learned 1-year demand forecasting
+Reduced planning latency and extended decision windows, delivering ~$35M annualized expected savings in network optimization
+Projections deployed weekly across the FC network, driving tactical planning decisions and real time reactive transfers
+Standardized data contracts and releases across 5+ tech/ops teams; implementation using Kotlin and Python
+
+Royal Bank of Canada, Capital Markets	    						                     June 2016 – January 2021
+US Rates Trading - Analyst/Associate | January 2018 - January 2021 | New York, NY
+Managed the firm’s 0-3 year tenor US Treasury business, ensuring sound risk management strategies
+Applied kernel methods and SVD to extract the principal components and loading vectors of my subsector, unlocking richer RV and hedging strategies 
+Developed relative value tools for our desk using Python, Pandas, NumPy, and Matplotlib to analyze bond market trends and support trading decisions 
+Designed intraday risk reporting tools to deliver real time insights for the trading desk and individual traders, enhancing the risk management process
+US Agency Mortgage Backed Securities Trading - Analyst | June 2016 - January 2018 | New York, NY 
+Assisted in the daily risk management of the firm’s 30y TBA flow and specified pools book  
+Conducted relative value analysis on TBA rolls using Python, Pandas, NumPy, and Matplotlib, providing key insights for roll trading decisions 
+Developed automated daily proprietary reports for the desk, covering operational risk, P&L, sector valuation, and inventory lists 
+LEADERSHIP & DEVELOPMENT
+Stanford | DeepLearning.AI – Machine Learning Specialization				             	             August 2023 – December 2023
+Certificate Course: Student | Final Grade: Completed | Online
+Topics Covered: Supervised and Unsupervised Learning Techniques, Advanced Learning Algorithms, Neural Networks, Linear Algebra, and Calculus
+Association of Latino Professionals in Finance and Accounting		                                                           September 2015 – June 2016
+President | Miami, FL
+Lead an executive team of 15 and represented over 1,200 finance and accounting students at Florida International University
+SKILLS & INTERESTS
+Programming Languages: Python, C/C++, Java/Kotlin, JavaScript/Typescript, Go, Git, Linux, Bash, SQL
+Web: React, Node.js, Docker/Compose, Jenkins, Selenium, AWS (Lambda, EC2, S3, API Gateway, OpenSearch, MSK, EKS, SDK, CDK), Terraform, Helm
+Data: Hadoop, Spark, Kafka, PyTorch, JAX, TensorFlow, PostgreSQL, MongoDB, DynamoDB, Pinecone, NumPy, Pandas, Scikit, Matplotlib, Seaborn
+Optimization: adaGrad/SGD/AdamW, Kernel Methods, PCA, Convolutional Neural Networks, Recurrent Neural Networks, Transformers, GANS
+Certifications: Stanford and DeepLearning.AI - Machine Learning Specialization, Dataquest.io Python Data Scientist, Series 63, Series 7, Series 3
