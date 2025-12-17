@@ -128,7 +128,3 @@ Edit [static/css/resume.css](static/css/resume.css) to customize:
 - Colors and spacing
 - Print layout
 - Responsive breakpoints
-
-## License
-
-Personal project - All rights reserved.

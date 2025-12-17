@@ -127,8 +127,8 @@ class ResumeParser:
         # Determine paragraph type based on structure
         full_text = para.text.strip()
         
-        # Check if it's a bullet point or list item
-        if full_text.startswith('•') or full_text.startswith('-') or full_text.startswith('o'):
+        # Check if it's a bullet point using Word's list formatting
+        if self._is_bullet_point(para, full_text):
             return {'type': 'bullet', 'content': formatted_runs}
         
         # Check if it looks like a job/education header (contains dates)
@@ -136,6 +136,35 @@ class ResumeParser:
             return {'type': 'header', 'content': formatted_runs}
         
         return {'type': 'text', 'content': formatted_runs}
+    
+    def _is_bullet_point(self, para, text):
+        """Determine if paragraph is a bullet point."""
+        # Check for explicit bullet characters
+        if text.startswith('•') or text.startswith('-') or text.startswith('o') or text.startswith('◦'):
+            return True
+        
+        # Check Word's numbering/list style
+        if para.style and para.style.name.startswith('List'):
+            return True
+        
+        # Check for list formatting in paragraph properties
+        pPr = para._element.pPr
+        if pPr is not None:
+            numPr = pPr.numPr
+            if numPr is not None:
+                return True
+        
+        # Heuristic: starts with capital letter and is descriptive (not a header)
+        # Typical for project bullet points that describe accomplishments
+        if (text and 
+            len(text) > 40 and 
+            not self._contains_date_pattern(text) and
+            not text.endswith(':') and
+            text[0].isupper() and
+            any(word in text.lower() for word in ['developed', 'designed', 'created', 'implemented', 'performed', 'built', 'configured', 'integrated', 'automated', 'managed', 'assisted', 'conducted', 'lead', 'trained', 'analyzed'])):
+            return True
+        
+        return False
     
     def _contains_date_pattern(self, text):
         """Check if text contains date patterns like 'May 2025' or '2016-2021'."""
